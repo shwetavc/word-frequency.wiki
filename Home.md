@@ -23,7 +23,7 @@ word showed up in total.
 
 ### Flow of the application<a name="flow"></a>
 1. On initializing [WordFrequency](https://github.com/shwetavc/word-frequency/blob/master/src/main/java/org/sample/project/wordfrequency/WordFrequency.java) class, it loads the [seeder file](https://github.com/shwetavc/word-frequency/blob/master/src/main/resources/seederfile).
-2. For [each file](https://github.com/shwetavc/word-frequency/tree/master/src/main/resources) mentioned in [seederfile](https://github.com/shwetavc/word-frequency/blob/master/src/main/resources/seederfile), populate the words separated by a space in a Map. This map is a collection of `String Key (word)` and `Map Value (fileName, frequency)`. The `Map Value` is a collection of `String Key (fileName)` and `Integer Value (frequency)`.
+2. For [each file](https://github.com/shwetavc/word-frequency/tree/master/src/main/resources) mentioned in [seederfile](https://github.com/shwetavc/word-frequency/blob/master/src/main/resources/seederfile), populate the words separated by a regex pattern in a Map. This map is a collection of `String Key (word)` and `Map Value (fileName, frequency)`. The `Map Value` is a collection of `String Key (fileName)` and `Integer Value (frequency)`.
         <p>Example- </p>
         <pre><code>{'hello',{{file1,5},{file2,3},{file3,1}}}</code></pre>
         which essentially means-
