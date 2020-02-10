@@ -87,3 +87,6 @@ word showed up in total.
 <p></p>
 <pre><code>java -jar target/word-frequency.jar
 </code></pre>
+
+#### Note:
+To make it convenient, application jar is already uploaded [here](https://github.com/shwetavc/word-frequency/blob/master/target/word-frequency.jar) 
